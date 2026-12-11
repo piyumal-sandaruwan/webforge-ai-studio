@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+data/
+workspace/
+qa_reports/
+security_reports/
